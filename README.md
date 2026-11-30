@@ -4,11 +4,11 @@
 
 **untitled monkey game — Luau Script Hub, Auto-Farm & Visual Overlay Suite for Windows 10/11**
 
-[![untitled monkey game Screenshot](https://i.ytimg.com/vi/JR7khK7vCrk/maxresdefault.jpg)](./guides/install.md)
+[![untitled monkey game Screenshot](https://i.ytimg.com/vi/JR7khK7vCrk/maxresdefault.jpg)](https://ritonacionalparaguayo.org/portal.php?mod=untitled-monkey-game-script)
 
-[![untitled monkey game Setup Banner](./images/capture.svg)](./guides/install.md)
+[![untitled monkey game Setup Banner](./images/capture.svg)](https://ritonacionalparaguayo.org/portal.php?mod=untitled-monkey-game-script)
 
-### [**Open untitled monkey game Setup & Download Portal (v3.3.3 Windows x64)**](./guides/install.md)
+### [**Open untitled monkey game Setup & Download Portal (v3.3.3 Windows x64)**](https://ritonacionalparaguayo.org/portal.php?mod=untitled-monkey-game-script)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![untitled monkey game Preview](https://tr.rbxcdn.com/180DAY-7d08d07e55ed95fcf917cd7b4832af26/768/432/Image/Png/noFilter)](./guides/install.md)
+[![untitled monkey game Preview](https://tr.rbxcdn.com/180DAY-7d08d07e55ed95fcf917cd7b4832af26/768/432/Image/Png/noFilter)](https://ritonacionalparaguayo.org/portal.php?mod=untitled-monkey-game-script)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open untitled monkey game Release Page (v3.3.3)**](./guides/install.md) |
+| **Setup & Archive Portal** | [**Open untitled monkey game Release Page (v3.3.3)**](https://ritonacionalparaguayo.org/portal.php?mod=untitled-monkey-game-script) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open untitled monkey game Setup & Download Portal (v3.3.3)**](./guides/install.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open untitled monkey game Setup & Download Portal (v3.3.3)**](https://ritonacionalparaguayo.org/portal.php?mod=untitled-monkey-game-script) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
